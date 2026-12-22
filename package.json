@@ -47,7 +47,7 @@
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.4",
     "@compodoc/compodoc": "^2.0.0",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@storybook/addon-a11y": "^11.0.7",
     "@storybook/addon-docs": "^11.0.5",
     "@storybook/angular": "^11.0.7",
